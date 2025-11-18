@@ -4,24 +4,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>test-test</title>
 </head>
 
 <body>
-    test-test
-    <h1>Formulaire</h1>
-    <form action="/submit" method="POST">
-        <label for="name">Nom :</label>
-        <input type="text" id="name" name="name" required>
-        <br><br>
-        <label for="email">Email :</label>
-        <input type="email" id="email" name="email" required>
-        <br><br>
-        <label for="message">Message :</label>
-        <textarea id="message" name="message" rows="4" required></textarea>
-        <br><br>
-        <button type="submit">Envoyer</button>
-    </form>
-</body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        main {
+            padding: 2rem;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #f1f1f1;
+            text-align: center;
+            padding: 1rem;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+    </head>
+
+    <body>
+        <header>
+            <h1>Bienvenue sur notre site</h1>
+        </header>
+        <main>
+            <p>Ceci est la page d'accueil de notre application.</p>
+            <button onclick="alert('Bienvenue!')">Cliquez ici</button>
+        </main>
+        <footer>
+            <p>&copy; 2025 Mon Application. Tous droits réservés.</p>
+        </footer>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
 
 </html>
