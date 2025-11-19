@@ -1,56 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>test-test</title>
-</head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-<body>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    header {
+      background-color: #4caf50;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
 
-        header {
-            background-color: #4CAF50;
-            color: white;
-            padding: 1rem;
-            text-align: center;
-        }
+    main {
+      padding: 2rem;
+      text-align: center;
+    }
 
-        main {
-            padding: 2rem;
-            text-align: center;
-        }
+    footer {
+      background-color: #f1f1f1;
+      text-align: center;
+      padding: 1rem;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
 
-        footer {
-            background-color: #f1f1f1;
-            text-align: center;
-            padding: 1rem;
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-        }
-    </style>
-    </head>
-
-    <body>
-        <header>
-            <h1>Bienvenue sur notre site</h1>
-        </header>
-        <main>
-            <p>Ceci est la page d'accueil de notre application.</p>
-            <button onclick="alert('Bienvenue!')">Cliquez ici</button>
-        </main>
-        <footer>
-            <p>&copy; 2025 Mon Application. Tous droits réservés.</p>
-        </footer>
-        <script type="module" src="/src/main.tsx"></script>
-    </body>
-
+  <body>
+    <header>
+      <h1>Bienvenue sur notre site</h1>
+    </header>
+    <main>
+      <p>Ceci est la page d'accueil de notre application.</p>
+      <button onclick="alert('Bienvenue!')" class="clic-btn">
+        Cliquez ici
+      </button>
+    </main>
+    <footer>
+      <p>&copy; 2025 Mon Application. Tous droits réservés.</p>
+    </footer>
+    <!-- <script type="module" src="/src/main.tsx"></script> -->
+  </body>
 </html>
